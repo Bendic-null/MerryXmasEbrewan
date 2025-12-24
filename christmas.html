@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas - Animated Tree</title>
+    <link rel="stylesheet" href="christmas.css">
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="Joy to the World with Lyrics  Christmas Carol & Song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="snow-container" id="snowContainer"></div>
+
+    <div class="main-container">
+        <div class="star-container">
+            <div class="star" id="star">★</div>
+            <div class="star-glow"></div>
+        </div>
+
+        <canvas id="treeCanvas"></canvas>
+
+        <div class="trunk" id="trunk">
+            <div class="trunk-segment"></div>
+            <div class="trunk-segment"></div>
+            <div class="trunk-segment"></div>
+        </div>
+
+        <div class="message-container">
+            <h1 class="christmas-message" id="message">Merry Christmas! 🎄</h1>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn active" id="toggleSnow">
+                <span class="btn-icon">❄️</span>
+                <span class="btn-text">Snow</span>
+            </button>
+            <button class="control-btn active" id="toggleLights">
+                <span class="btn-icon">💡</span>
+                <span class="btn-text">Lights</span>
+            </button>
+            <button class="control-btn" id="toggleMusic">
+                <span class="btn-icon">🎵</span>
+                <span class="btn-text">Music</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <script src="christmas.js"></script>
+</body>
+
+</html>
